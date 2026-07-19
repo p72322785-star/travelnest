@@ -1,0 +1,29 @@
+.guide-card {
+  width: 280px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.guide-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.guide-card h3 {
+  color: #008080;
+  margin-top: 15px;
+}
+
+.guide-card h4 {
+  color: #555;
+}
+
+.guide-card p {
+  color: #666;
+  line-height: 1.5;
+}

@@ -1,0 +1,19 @@
+.testimonial-card {
+  background-color: white;
+  padding: 20px;
+  width: 280px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card h3 {
+  color: #008080;
+  margin-bottom: 15px;
+}
+
+.testimonial-card p {
+  color: #555;
+  line-height: 1.5;
+  font-style: italic;
+}

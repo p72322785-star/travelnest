@@ -1,0 +1,37 @@
+.package-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.package-card h3 {
+  color: #008080;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.package-card p {
+  color: #555;
+  margin: 10px 0;
+}
+
+.package-card h4 {
+  font-size: 22px;
+  color: #333;
+  margin: 15px 0;
+}
+
+.package-card button {
+  background-color: #008080;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.package-card button:hover {
+  background-color: #006666;
+}

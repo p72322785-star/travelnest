@@ -1,0 +1,21 @@
+.features-section {
+  padding: 50px;
+  text-align: center;
+}
+
+.features-section h2 {
+  margin-bottom: 30px;
+  color: #008080;
+}
+
+.feature-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .feature-container {
+    grid-template-columns: 1fr;
+  }
+}

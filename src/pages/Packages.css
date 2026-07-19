@@ -1,0 +1,51 @@
+.packages-page {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.packages-page h1 {
+  color: #008080;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.packages-page p {
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.packages-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 900px;
+  margin: auto;
+}
+
+@media (max-width: 768px) {
+  .packages-container {
+    grid-template-columns: 1fr;
+  }
+}
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.packages-page h2 {
+  margin-top: 60px;
+  color: #008080;
+}
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+.faq-container {
+  margin-top: 30px;
+}
